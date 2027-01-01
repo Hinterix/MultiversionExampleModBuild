@@ -1,0 +1,25 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = uri('https://maven.minecraftforge.net') }
+        maven { url = uri('https://maven.neoforged.net/releases') }
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'MultiversionExampleModBuild'
+
+// Only implemented modules are included. Empty version directories remain examples.
+def configured = providers.gradleProperty('active_modules').orElse('').get()
+configured.split(',').collect { it.trim() }.findAll { !it.isEmpty() }.each { moduleId ->
+    def parts = moduleId.split(':')
+    if (parts.length != 2 || !(parts[0] in ['fabric', 'forge', 'neoforge'])) {
+        throw new GradleException("Invalid active_modules entry: ${moduleId}; use loader:minecraftVersion")
+    }
+    def dir = file("${parts[0]}/${parts[1]}")
+    if (!new File(dir, 'build.gradle').isFile()) {
+        throw new GradleException("Module ${moduleId} has no build.gradle. Configure its real loader build before activating it.")
+    }
+    include(":${parts[0]}:${parts[1]}")
+    project(":${parts[0]}:${parts[1]}").projectDir = dir
+}

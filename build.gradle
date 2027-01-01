@@ -1,0 +1,40 @@
+import groovy.json.JsonSlurper
+
+plugins { id 'base' }
+
+def versionManifest = new JsonSlurper().parse(file('config/versions.json'))
+def configuredModules = providers.gradleProperty('active_modules').orElse('').get()
+    .split(',').collect { it.trim() }.findAll { !it.isEmpty() }
+
+tasks.register('listVersions') {
+    group = 'help'
+    description = 'Display all Minecraft release versions and example mod versions.'
+    doLast {
+        versionManifest.minecraft_versions.each { mc ->
+            println String.format('%-8s -> %-6s  Java %s', mc.minecraft, mc.mod_version_example, mc.java)
+        }
+    }
+}
+
+tasks.register('listModules') {
+    group = 'help'
+    description = 'Display configured buildable modules; version folder stubs are excluded.'
+    doLast {
+        if (configuredModules.isEmpty()) {
+            println 'No modules activated. Add real loader build.gradle files, then set active_modules in gradle.properties.'
+        } else {
+            configuredModules.each { println it }
+        }
+    }
+}
+
+tasks.register('buildAll') {
+    group = 'build'
+    description = 'Build all explicitly activated and configured loader/version modules.'
+    dependsOn configuredModules.collect { id -> ":${id}:build" }
+    doFirst {
+        if (configuredModules.isEmpty()) {
+            throw new GradleException('No buildable modules configured. This is a structure template; set active_modules only after implementing real loader builds.')
+        }
+    }
+}

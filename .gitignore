@@ -1,0 +1,7 @@
+**/.gradle/
+**/.vscode/
+**/build/
+**/run/
+**/.idea/
+*.iml
+TEMPLATE-STATUS.md

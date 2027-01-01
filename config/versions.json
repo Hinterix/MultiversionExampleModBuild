@@ -1,0 +1,124 @@
+{
+  "purpose": "Structure and version mapping only; not a list of supported loader releases",
+  "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+  ],
+  "minecraft_versions": [
+    {
+      "minecraft": "1.21",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.1",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.2",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.3",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.4",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.5",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.6",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.7",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.8",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.9",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.10",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "1.21.11",
+      "mod_version_example": "2.3.0",
+      "java": 21,
+      "minecraft_family": "1.21"
+    },
+    {
+      "minecraft": "26.1",
+      "mod_version_example": "2.4.0",
+      "java": 25,
+      "minecraft_family": "26.1"
+    },
+    {
+      "minecraft": "26.1.1",
+      "mod_version_example": "2.4.0",
+      "java": 25,
+      "minecraft_family": "26.1"
+    },
+    {
+      "minecraft": "26.1.2",
+      "mod_version_example": "2.4.0",
+      "java": 25,
+      "minecraft_family": "26.1"
+    },
+    {
+      "minecraft": "26.2",
+      "mod_version_example": "2.5.0",
+      "java": 25,
+      "minecraft_family": "26.2"
+    },
+    {
+      "minecraft": "26.3",
+      "mod_version_example": "2.6.0",
+      "java": 25,
+      "minecraft_family": "26.3"
+    },
+    {
+      "minecraft": "26.4",
+      "mod_version_example": "2.7.0",
+      "java": 25,
+      "minecraft_family": "26.4"
+    },
+    {
+      "minecraft": "26.4.1",
+      "mod_version_example": "2.7.0",
+      "java": 25,
+      "minecraft_family": "26.4"
+    }
+  ]
+}

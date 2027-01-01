@@ -1,0 +1,10 @@
+# Forge — Minecraft 1.21.1
+
+**Template only; not a built mod.**
+
+- Mod name: Forge ExampleMod
+- Example mod version: 2.3.0
+- Minecraft version: 1.21.1
+- Java toolchain reference: 21
+
+Before activating this module, create a working `build.gradle` from the official MDK/loader setup for this exact game version, provide the mod entrypoint, and add loader-specific metadata.

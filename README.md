@@ -45,6 +45,9 @@ Minecraft releases: `1.21`, `1.21.1`–`1.21.11`, `26.1`, `26.1.1`, `26.1.2`, `2
 --[BuildAllDependencies]--
 
 ```powershell
+.\gradlew.bat buildAll --refresh-dependencies
+
+``````powershell
 .\gradlew.bat clean buildAll
 ```  
 

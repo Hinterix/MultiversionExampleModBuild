@@ -39,6 +39,7 @@ Minecraft releases: `1.21`, `1.21.1`–`1.21.11`, `26.1`, `26.1.1`, `26.1.2`, `2
 | 26.4.x | 2.7.x | 25 |  
 
 `config/versions.json` records example initial patch `.0`. **Each branch's patch number is independent**; this file is illustrative and does not override actual Gradle project versions.  
+!! Make sure setting up "compatibilityLevel": "JAVA_17", if you are using mixins !!
 
 ## Gradle commands
 
